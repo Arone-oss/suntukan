@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Suntukan: Kanto Rumble</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="800" height="450"></canvas>
+  <div id="menu" class="overlay">
+    <h1>SUNTUKAN</h1>
+    <h2>Kanto Rumble</h2>
+    <p id="msg">Kuya Jun vs Tonyo. First to win 2 rounds takes the kanto.</p>
+    <div class="row">
+      <button class="lv" data-lv="0">Easy</button>
+      <button class="lv" data-lv="1">Normal</button>
+      <button class="lv" data-lv="2">Hard</button>
+    </div>
+    <small>Keyboard: A/D or arrows to move, W/Up/Space to jump, J punch, K kick, L block</small>
+  </div>
+</div>
+<div id="pad">
+  <div class="grp">
+    <button data-k="L">&#9664;</button>
+    <button data-k="R">&#9654;</button>
+    <button data-k="U">Jump</button>
+  </div>
+  <div class="grp">
+    <button data-k="B">Block</button>
+    <button data-k="P">Punch</button>
+    <button data-k="K">Kick</button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
